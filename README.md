@@ -1,47 +1,157 @@
-🎓 Student Performance Analytics
+# 🎓 Student Performance Analytics
 
-A Streamlit web app that estimates a student’s final marks using a trained Machine Learning model.
+A Machine Learning-based web application built using **Python and Streamlit** that predicts a student's estimated final marks based on academic performance, study habits, and other relevant factors.
 
-Live demo: https://student-performance-dr8bznsfvqujtd7goqj7rr.streamlit.app
+🌐 **Live Demo:** https://student-performance-dr8bznsfvqujtd7goqj7rr.streamlit.app
 
-Features
-Predicts estimated final marks
-Shows a rule-based category: Excellent (85+), Good (70+), Average (50+), Needs Improvement (below 50)
-Gives rule-based study recommendations
-Downloads the student report as a CSV file
-Inputs
+💻 **GitHub Repository:** 
 
-Attendance, study hours, previous marks, assignment score, sleep hours, revision hours, class participation, internet access, extracurricular activities, and stress level.
+---
 
-How the Project Was Built
-Data: Used a synthetic student performance dataset, kept as CSV files (raw, cleaned, and advanced versions).
-Model building: Worked in Google Colab. A scikit-learn Pipeline with a ColumnTransformer handles preprocessing and prediction together.
-Saving the model: Saved it as student_performance_model_v2.pkl, which the app loads with Joblib.
-App: Built the input form, results, recommendations, and report download in Streamlit (app.py).
-Deployment: Uploaded the files to GitHub and deployed on Streamlit Community Cloud.
-Challenges Solved
-Missing library: Added requirements.txt.
-Model loading error: Matched the scikit-learn version (1.6.1) used in Colab.
-Missing columns error: Matched the app’s column names with the model’s feature names.
-Tech Stack
+## ✨ Features
 
-Python 3.13, Streamlit, Pandas, NumPy, scikit-learn 1.6.1, Joblib
+- **Final Marks Prediction:** Predicts estimated final marks using a trained Machine Learning model.
+- **Performance Classification:** Categorizes students based on their predicted marks:
+  - Excellent: 85 and above
+  - Good: 70–84
+  - Average: 50–69
+  - Needs Improvement: Below 50
+- **Study Recommendations:** Provides rule-based recommendations to help students improve their academic performance.
+- **Student Report Download:** Allows users to download their prediction report in CSV format.
+- **Interactive Interface:** Provides a user-friendly web interface built with Streamlit.
 
-Main Files
-File	Purpose
-app.py	Streamlit application
-student_performance_model_v2.pkl	Trained model used by the app
-requirements.txt	Required libraries
-*.csv	Raw, cleaned, and advanced datasets
-Run Locally
-git clone 
+---
+
+## 📊 Input Features
+
+The application considers the following parameters for predicting student performance:
+
+1. Attendance
+2. Study Hours
+3. Previous Marks
+4. Assignment Score
+5. Sleep Hours
+6. Revision Hours
+7. Class Participation
+8. Internet Access
+9. Extracurricular Activities
+10. Stress Level
+
+---
+
+## 🛠️ How the Project Was Built
+
+### 1. Dataset Preparation
+- Used a synthetic student performance dataset.
+- Maintained separate CSV files for raw, cleaned, and advanced datasets.
+- Performed data preprocessing and preparation for model training.
+
+### 2. Model Development
+- Developed and trained the Machine Learning model using Google Colab.
+- Used Scikit-learn for model development.
+- Implemented a Pipeline with ColumnTransformer for preprocessing and prediction.
+- Saved the trained model as `student_performance_model_v2.pkl`.
+
+### 3. Web Application Development
+- Developed the application using Streamlit.
+- Created an interactive input form for student details.
+- Integrated the trained Machine Learning model using Joblib.
+- Implemented prediction results, performance categories, study recommendations, and CSV report downloads.
+
+### 4. Deployment
+- Uploaded the project files to GitHub.
+- Deployed the application using Streamlit Community Cloud.
+- Configured the required dependencies using `requirements.txt`.
+
+---
+
+## ⚙️ Challenges Faced and Solutions
+
+| Challenge | Solution |
+|---|---|
+| Missing libraries during deployment | Added a `requirements.txt` file with the required dependencies. |
+| Model loading error | Matched the Scikit-learn version (1.6.1) used during model training. |
+| Missing columns error | Ensured that the input column names matched the model's expected feature names. |
+
+---
+
+## 💻 Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Python 3.13 | Programming Language |
+| Streamlit | Web Application Development |
+| Pandas | Data Manipulation |
+| NumPy | Numerical Computation |
+| Scikit-learn 1.6.1 | Machine Learning |
+| Joblib | Model Serialization |
+| Google Colab | Model Training |
+| GitHub | Version Control and Project Hosting |
+| Streamlit Community Cloud | Application Deployment |
+
+---
+
+## 📁 Project Structure
+
+```text
+Students_Performance_Analysis/
+│
+├── app.py
+├── student_performance_model_v2.pkl
+├── requirements.txt
+│
+├── raw_dataset.csv
+├── cleaned_dataset.csv
+├── advanced_dataset.csv
+│
+└── README.md
+```
+
+*Note: CSV filenames are illustrative. Replace them with the actual filenames in your repository.*
+
+---
+
+## 🚀 Run the Project Locally
+
+Follow these steps to run the application on your local machine.
+
+**Step 1: Clone the Repository**
+
+```bash
+git clone https://github.com/Njoshi2029/Students_Performance_Analysis.git
+```
+
+**Step 2: Navigate to the Project Directory**
+
+```bash
 cd Students_Performance_Analysis
+```
+
+**Step 3: Install Dependencies**
+
+```bash
 pip install -r requirements.txt
+```
+
+**Step 4: Run the Streamlit Application**
+
+```bash
 streamlit run app.py
-Note
+```
 
-This is an educational project using a synthetic dataset. Predictions are estimates, not guaranteed academic outcomes.
+The application will open in your default browser.
 
-Author
+---
 
+## 📌 Note
+
+This project is developed for educational purposes using a synthetic student performance dataset.
+
+The predicted marks are estimates generated by a Machine Learning model and should not be considered guaranteed academic results.
+
+---
+
+## 👩‍💻 Author
 Shraddha Satish Khare, M.Sc. (Computer Applications)
+**Developed as a Machine Learning and Web Application Development Project.**
+
