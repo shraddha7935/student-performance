@@ -4,7 +4,7 @@ A Machine Learning-based web application built using **Python and Streamlit** th
 
 🌐 **Live Demo:** https://student-performance-dr8bznsfvqujtd7goqj7rr.streamlit.app
 
-💻 **GitHub Repository:** 
+💻 **GitHub Repository:** https://github.com/shraddha7935/student-performance
 
 ---
 
