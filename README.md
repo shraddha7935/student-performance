@@ -118,7 +118,7 @@ Follow these steps to run the application on your local machine.
 **Step 1: Clone the Repository**
 
 ```bash
-git clone https://github.com/Njoshi2029/Students_Performance_Analysis.git
+git clone https://github.com/shraddha7935/student-performance.git
 ```
 
 **Step 2: Navigate to the Project Directory**
