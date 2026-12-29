@@ -34,7 +34,7 @@ student_performance_model_v2.pkl	Trained model used by the app
 requirements.txt	Required libraries
 *.csv	Raw, cleaned, and advanced datasets
 Run Locally
-git clone https://github.com/Njoshi2029/Students_Performance_Analysis.git
+git clone 
 cd Students_Performance_Analysis
 pip install -r requirements.txt
 streamlit run app.py
